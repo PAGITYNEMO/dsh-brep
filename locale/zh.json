@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "B-rep 内核",
+    "description": "直连 OpenCASCADE 的精确 B-rep：拓扑、质量属性、几何语义（顶点/边邻接/面法向/半径/轴）、布尔/圆角/倒角/截面/清理/最小间隙、STEP/BREP/IGES/STL。不是网格，不是界面自动化。"
+  }
+}

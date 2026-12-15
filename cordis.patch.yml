@@ -1,0 +1,5 @@
+# dsh-brep: direct OpenCASCADE B-rep kernel door.
+
+- insert:
+    - id: dsh-brep
+      name: '@local/dsh-brep'

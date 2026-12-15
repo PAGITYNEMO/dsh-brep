@@ -1,0 +1,44 @@
+{
+  "name": "@local/dsh-brep",
+  "version": "0.2.2",
+  "type": "module",
+  "description": "Direct OpenCASCADE B-rep kernel: exact solids, topology, geometry semantics, Boolean/fillet/section/clean/distance, STEP/BREP/IGES/STL.",
+  "license": "MIT",
+  "author": "PAGITYNEMO",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/PAGITYNEMO/dsh-brep.git"
+  },
+  "homepage": "https://github.com/PAGITYNEMO/dsh-brep#readme",
+  "bugs": {
+    "url": "https://github.com/PAGITYNEMO/dsh-brep/issues"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "lib",
+    "worker.py",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "LICENSE",
+    "requirements.txt"
+  ],
+  "engines": {
+    "dsh": "^0.3.0-rc.2"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "scripts": {
+    "test": "node --test test/brep.test.mjs"
+  }
+}

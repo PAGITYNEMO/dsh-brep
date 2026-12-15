@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "B-rep kernel",
+    "description": "Direct OpenCASCADE exact B-rep access: topology, mass properties, geometry semantics (vertex coords, edge adjacency, face normals/radii/axes), Boolean/fillet/chamfer/section/clean/distance, STEP/BREP/IGES/STL. Not a mesh and not a UI macro."
+  }
+}
